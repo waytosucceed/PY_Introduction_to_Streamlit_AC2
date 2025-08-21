@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles1.css">
+    <!-- Optional: Font Awesome for Eye Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        main {
+            width: 90%;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 80%;
+        }
+
+        .close {
+            position: absolute;
+            top: 30px;
+            right: 35px;
+            color: #ffffff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: #ff0000;
+        }
+
+        .eye-icon {
+            cursor: pointer;
+            font-size: 1.2rem;
+            margin-left: 10px;
+            color: #333;
+            display: none;
+            /* Hidden initially */
+        }
+
+        .eye-icon:hover {
+            color: #007BFF;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+        Challenges
+        <!-- 👉🏽
+        <a href="https://colab.research.google.com/drive/1YXVfbE_b2HNCKZNZWgDV0zjkm2emj8vP?usp=sharing" target="_blank"
+            class="button">Open Template</a> -->
+    </p>
+
+    <main>
+        <section id="activity1">
+            <h2>Challenge Activity: Water Buddy App
+
+            </h2>
+            <p style="font-size: 1.4rem; line-height: 2.5rem;">
+               In this activity, you will create a simple and helpful Water Buddy app that calculates the amount of water you should drink every day based on your weight and age. Just enter your age and weight, and the app will instantly tell you your daily water requirement in liters. 
+    
+            <p>
+                <b>
+                    Output:
+                </b> <br>
+            <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_53.gif" alt="">
+            </div>
+
+            </p>
+            </p>
+
+            <div style="display: flex;">
+                <!-- <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+                    <img src="./images/Image_27.png" class="answer-img" id="answer-img2" alt="Student selection example"
+                        style="width: 50%; display: none;">
+                </div> -->
+                <!-- <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn1">Output</button>
+                   // Eye icon to be shown only after Output is visible
+                    <i class="fas fa-eye eye-icon" id="eyeIcon" title="View Image"></i>
+                    <img src="./images/Image_41.gif" class="answer-img" id="answer-img1" alt="Student selection example"
+                        style="width: 100%; display: none;">
+                </div> -->
+            </div>
+
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 1: Create a Project Folder and File
+                </b>
+            <ul>
+                <li> Create a new folder named <b>WaterBuddyApp</b></li>
+                <li> Inside the folder, create a Python file named <b>app.py</b></li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="25%" src="./images/Image_54.png" alt="">
+            </div>
+            </p>
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 2: Import Streamlit
+
+                </b>
+            <ul>
+                <li> At the top of the file, import Streamlit library using import streamlit as st</li>
+
+
+
+            </ul>
+
+            <div style="justify-content: center; display: flex; "> <img width="25%" src="./images/Image_55.png" alt="">
+            </div>
+
+            </p>
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 3: Set Up App Layout and Page Settings
+                </b>
+            <ul>
+                <li>
+                    Use <b>st.set_page_config()</b> function
+                    <ul>
+                        <li>Set <b>page_title</b> as <b>"Water Buddy"</b></li>
+                        <li>Set <b>page_icon</b> to 💧 (emoji)</li>
+                    </ul>
+                </li>
+                
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_56.png" alt="">
+            </div>
+            </p>
+
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 4: Add a Title and Description
+                </b>
+
+            <ul>
+               <li>
+                Use <b>st.title()</b> function
+                <ul>
+                    <li>Set the title text to <b>"Water Buddy"</b></li>
+                </ul>
+               </li>
+               <li>
+                Use <b>st.markdown()</b> to display:
+                <br><b>Stay hydrated!</b> 
+<br>Enter your details below to find out how much water you should drink in a day.
+
+               </li>
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_57.png" alt="">
+            </div>
+
+            </p>
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 5: Add Input Fields for Age and Weight
+                </b>
+
+            <ul>
+                <li>Use <b>st.number_input()</b> to take the user’s age with label <b>"How old are you?" min_value=0</b> and <b>max_value=120</b>, store in variable <b>age</b></li>
+                <li>Use <b>st.number_input()</b> with label <b>"Enter your weight (kg)"</b> min_value=1, max_value=200, store input in variable <b>weight</b></li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_58.png" alt="">
+            </div>
+
+            </p>
+
+
+             <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 6: Calculate Daily Water Requirement
+                </b>
+
+            <ul>
+                <li>Create a variable called <b>water_ml</b>. Multiply the weight by 35 and store the result in <b>water_ml</b>. This gives the amount of water in milliliters.</li>
+                <li>Create another variable called <b>water_liters</b>. Divide <b>water_ml</b> by <b>1000</b> and store the result in <b>water_liters</b>. This converts milliliters into liters.</li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_59.png" alt="">
+            </div>
+
+            </p>
+
+             <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 7: Display the Result
+                </b>
+
+            <ul>
+                <li>Use <b>st.subheader()</b> to add heading <b>"Your Daily Water Need"</b></li>
+                <li>Use <b>st.markdown()</b> to display the message:
+<br><b>You should drink [water_liters] liters of water every day. 💧</b>
+</li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_60.png" alt="">
+            </div>
+
+            </p>
+
+
+
+            <br><br>
+        </section>
+    </main>
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+
+    <!-- Modal HTML -->
+    <div id="imageModal" class="modal">
+        <span class="close" id="closeModal">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get elements safely
+            const showCodeBtn = document.getElementById('show-answer-btn2');
+            const codeImg = document.getElementById('answer-img2');
+
+            const showOutputBtn = document.getElementById('show-answer-btn1');
+            const outputImg = document.getElementById('answer-img1');
+            const eyeIcon = document.getElementById('eyeIcon');
+
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            const closeModal = document.getElementById('closeModal');
+
+            // Initialize display state
+            if (codeImg) codeImg.style.display = 'none';
+            if (outputImg) outputImg.style.display = 'none';
+            if (eyeIcon) eyeIcon.style.display = 'none';
+
+            // Show/Hide Code
+            if (showCodeBtn && codeImg) {
+                showCodeBtn.addEventListener('click', function () {
+                    if (codeImg.style.display === 'none' || codeImg.style.display === '') {
+                        codeImg.style.display = 'block';
+                        this.textContent = 'Hide Code';
+                    } else {
+                        codeImg.style.display = 'none';
+                        this.textContent = 'Show Code';
+                    }
+                });
+            }
+
+            // Show/Hide Output
+            if (showOutputBtn && outputImg && eyeIcon) {
+                showOutputBtn.addEventListener('click', function () {
+                    if (outputImg.style.display === 'none' || outputImg.style.display === '') {
+                        outputImg.style.display = 'block';
+                        eyeIcon.style.display = 'inline';
+                        this.textContent = 'Hide Output';
+                    } else {
+                        outputImg.style.display = 'none';
+                        eyeIcon.style.display = 'none';
+                        this.textContent = 'Output';
+                    }
+                });
+            }
+
+            // Eye Icon -> Show Modal
+            if (eyeIcon && modal && modalImg) {
+                eyeIcon.addEventListener('click', function () {
+                    modal.style.display = 'block';
+                    modalImg.src = './images/Image_41.gif'; // Update path if dynamic
+                });
+            }
+
+            // Close Modal Button
+            if (closeModal && modal) {
+                closeModal.addEventListener('click', function () {
+                    modal.style.display = 'none';
+                });
+            }
+
+            // Click outside modal to close
+            if (modal) {
+                window.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        modal.style.display = 'none';
+                    }
+                });
+            }
+        });
+    </script>
+
+
+
+</body>
+
+</html>

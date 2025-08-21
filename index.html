@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <style>
+        .output-image {
+            display: none;
+            margin-top: 20px;
+            width: 70%;
+            border: 2px solid #ccc;
+        }
+
+        #toggleBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+    </style>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Mini Activity</p> -->
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Activity
+        <!-- <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/face_detection_video_template.git" target="_blank"
+            class="button">Open Template</a> -->
+    </p>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Let's consider you are building a social media app for connecting people with similar hobbies. <br>A social media app requires you to store details of registered people.</p> -->
+    <main style="width: 90%;">
+        <section id="activity1">
+            <h2>Activity: About You App</h2>
+
+
+
+            <!-- <button id="toggleBtn" class="show-answer-btn ">Show Output</button>
+
+            <div id="imageContainer">
+                <img class="output-image" src="./images/Image_21.gif" alt="Output Image 1" />
+                <img class="output-image" src="./images/Image_22.gif" alt="Output Image 2" />
+            </div> -->
+
+
+            <!-- <ul style="font-size: 1.4rem;">
+                <li>Watches a folder live</li>
+                <li>Prints a message when a file is added, moved, deleted, or modified</li>
+            </ul> -->
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 1:  Create a Project Folder and File
+                </b>
+            <ul>
+                <li>Create a new folder named AboutYouApp</li>
+                <li>Inside the folder, create a Python file named <b style="color: blue;"><u>app.py</u></b></li>
+
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="25%" src="./images/Image_40.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 2: Install Streamlit</b>
+                <ul>
+                    <li>Open the Terminal</li>
+                    <li>Type the command to install Streamlit:</li>
+                </ul>
+                <p style="text-align: center;">
+                    <b style="font-size: 1.4rem; color: blueviolet;">pip install streamlit</b>
+                </p>
+                <div style="justify-content: center; display: flex; "> <img width="65%" src="./images/Image_41.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 3: Import Streamlit</b>
+                <ul>
+                    <li>At the top of the file, import Streamlit library using <b>import streamlit as st</b></li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="25%" src="./images/Image_42.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 4: Set Up App Layout and Page Settings</b>
+                <ul>
+                    <li>
+                       Use <b>st.set_page_config()</b> function 
+                       <ul>
+                        <li>Set <b>page_title</b> as "About You"</li>
+                        <li>Set <b>page_icon</b> to 👤 (emoji)</li>
+                       </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="55%" src="./images/Image_43.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 5: Add a Title</b>
+                <ul>
+                    <li>
+                        Use <b>st.title()</b> function
+                        <ul>
+                            <li>Set the title text to <b>"Help us to know you better"</b></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="55%" src="./images/Image_44.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 6: Add Introductory Message with Formatting</b>
+                <ul>
+                    <li>
+                        Use st.markdown() to display:
+<br><b>Welcome! 👋 </b> 
+<br><i>Before we start, here are a few things we’re curious about:</i>
+
+                    </li>
+                    <li><b>Who you are 🧍</b></li>
+                    <li><b>What you love ❤️</b></li>
+                    <li><b>What you dream about 🌟</b></li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_45.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 7: Add a Heading for Basic Info</b>
+                <ul>
+                    <li>
+                        Use st.header() function
+                        <ul>
+                            <li>Set the header text to <b>"Basic Information"</b></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_46.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 8: Add Input Fields for Name and Age</b>
+                <ul>
+                    <li>Use <b>st.text_input()</b> with label <b>"What's your name?"</b> to take the user’s name and store it in variable <b>name</b></li>
+                    <li>Use <b>st.number_input()</b> to take the user’s age with label <b>"How old are you?"</b> <b>min_value=0</b> and <b>max_value=120</b>, store in variable <b>age</b></li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_47.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 9: Add a Heading for Favorites</b>
+                <ul>
+                    <li>
+                        Use <b>st.header()</b> function
+                        <ul>
+                            <li>Set the header text to <b>"Your Favorites"</b></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_48.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 10: Add Color Picker and Text Inputs for Favorites</b>
+                <ul>
+                    <li>Use <b>st.color_picker()</b> with label <b>"What is your favorite color?"</b> and store in <b>fav_color</b></li>
+                    <li>Use <b>st.text_input()</b> with label <b>"What is your favorite food?"</b> to take favorite food and store in <b>fav_food</b></li>
+                    <li>Use <b>st.text_input()</b> with label <b>"If you could achieve one big dream, what would it be?"</b> to take favorite hobby and store in <b>fav_hobby</b></li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_49.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 11: Add a Heading for Dreams</b>
+                <ul>
+                    <li>Use <b>st.header()</b> function
+                    <ul>
+                        <li>Set the header text to <b>"Your Dreams"</b></li>
+                    </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_50.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 12: Add Input Field for Dreams</b>
+                <ul>
+                    <li>
+                       Use <b>st.text_input()</b> with label <b>"If you could achieve one big dream, what would it be?"</b> to ask about dreams or goals, store in variable <b>dream</b> 
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="55%" src="./images/Image_51.png" alt="">
+            </div>
+            </p>
+            <p>
+               <b style="color: blueviolet;">Step 13: Display a Summary of User Inputs</b> 
+               <ul>
+                <li>Use <b>st.subheader()</b> to add <b>"Your Summary"</b> heading</li>
+                <li>Use an if statement to check all variables (name, age, fav_color, fav_food, fav_hobby, dream) are filled</li>
+                <li>If yes, use <b>st.write()</b> to display all user inputs clearly</li>
+                <li>If not, use <b>st.write()</b> to prompt user to complete all fields</li>
+               </ul>
+               <div style="justify-content: center; display: flex; "> <img width="55%" src="./images/Image_52.png" alt="">
+            </div>
+            </p>
+
+
+
+            
+            
+
+            <br><br>
+
+        </section>
+    </main>
+
+
+
+
+    <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+    <br> <br>
+    <script>
+        //  const toggleBtn = document.getElementById('toggleBtn');
+        //     const outputImage = document.getElementById('outputImage');
+
+        //     toggleBtn.addEventListener('click', () => {
+        //         const isVisible = outputImage.style.display === 'block';
+        //         outputImage.style.display = isVisible ? 'none' : 'block';
+        //         toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        //     });
+
+
+        const toggleBtn = document.getElementById('toggleBtn');
+        const images = document.querySelectorAll('.output-image');
+
+        toggleBtn.addEventListener('click', () => {
+            const isVisible = images[0].style.display === 'block';
+
+            images.forEach(img => {
+                img.style.display = isVisible ? 'none' : 'block';
+            });
+
+            toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        });
+
+
+        document.getElementById('show-answer-btn1').addEventListener('click', function () {
+            var img1 = document.getElementById('answer-img1');
+            var img3 = document.getElementById('answer-img2');
+
+            if (img1.style.display === 'none' || img1.style.display === '') {
+                img1.style.display = 'block';
+                img3.style.display = 'block'; // Show answer-img3 as well
+                this.textContent = 'Hide Answer';
+            } else {
+                img1.style.display = 'none';
+                img3.style.display = 'none'; // Hide answer-img3 as well
+                this.textContent = 'Show Answer';
+            }
+        });
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     for (let i = 1; i <= 1; i++) {
+        //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+        //         const img = document.getElementById('answer-img' + i);
+
+        //         // Create the container div
+        //         const container = document.createElement('div');
+        //         container.classList.add('image-container');
+        //         img.parentNode.insertBefore(container, img);
+        //         container.appendChild(img);
+
+        //         // Create the full-screen icon
+        //         const icon = document.createElement('span');
+        //         icon.classList.add('fullscreen-icon');
+        //         icon.innerHTML = '⛶';
+        //         icon.style.color = 'white'; 
+        //         icon.style.display = 'none'; // Initially hide the icon
+        //         container.appendChild(icon);
+
+        //         // Event listener to show/hide image and icon
+        //         showAnswerBtn.addEventListener('click', function() {
+        //             if (img.style.display === 'none' || img.style.display === '') {
+        //                 img.style.display = 'block';
+        //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+        //                 this.textContent = 'Hide Code';
+        //             } else {
+        //                 img.style.display = 'none';
+        //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+        //                 this.textContent = 'Show Code';
+        //             }
+        //         });
+
+        //         // Add full-screen functionality
+        //         icon.addEventListener('click', function () {
+        //             openFullscreen(img.src);
+        //         });
+
+        //         img.style.display = 'none'; // Initially hide the image
+        //     }
+        // });
+
+
+        // function openFullscreen(imageSrc) {
+        //     let fullScreenWindow = window.open("");
+        //     fullScreenWindow.document.write(`<img src="${imageSrc}" style="width: 100%; height: auro;">`);
+        //     fullScreenWindow.document.body.style.margin = "0";
+        //     fullScreenWindow.document.body.style.overflow = "hidden";
+        // }
+        function openFullscreen(imageSrc) {
+            let fullScreenWindow = window.open("");
+            fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+            fullScreenWindow.document.body.style.margin = "0";
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
